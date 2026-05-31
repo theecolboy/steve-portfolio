@@ -140,10 +140,47 @@ export default function Home() {
             <div className="relative">
               <div className="absolute inset-0 bg-gradient-to-br from-accent/20 to-primary/20 rounded-2xl blur-2xl" />
               <img 
-                src="/manus-storage/pasted_file_uNZ3xF_WhatsAppImage2026-05-31at10.18.51_14c90aab.jpeg"
+                src="/manus-storage/pasted_file_dtjywy_image_12f3901b.png"
                 alt="Stephen Ndungu Kamande"
                 className="relative rounded-2xl shadow-2xl w-full h-auto object-cover"
               />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* About Section with Developer Image */}
+      <section className="py-20 md:py-32 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            {/* Image */}
+            <div className="order-2 md:order-1">
+              <img 
+                src="https://d2xsxph8kpxj0f.cloudfront.net/310519663702425039/jauxGBRwKMk5V9N5e4riqk/programmer-working-npWiuK2FNXGTVWG88P3z6J.webp"
+                alt="Developer at work"
+                className="rounded-2xl shadow-lg w-full h-auto object-cover"
+              />
+            </div>
+
+            {/* Content */}
+            <div className="order-1 md:order-2 space-y-6">
+              <h2 className="text-4xl md:text-5xl font-bold text-primary">About Me</h2>
+              <p className="text-lg text-foreground/80 leading-relaxed">
+                With expertise in both frontend and backend development, I focus on creating responsive, user-friendly, and scalable applications using modern technologies. I'm passionate about solving complex problems and delivering exceptional digital experiences.
+              </p>
+              <p className="text-lg text-foreground/80 leading-relaxed">
+                Based in Nairobi, Kenya, I work with businesses and individuals to transform their ideas into powerful digital solutions. My approach combines technical excellence with creative design thinking.
+              </p>
+              <div className="flex gap-4 pt-4">
+                <div className="space-y-2">
+                  <p className="font-semibold text-primary">Full-Stack Developer</p>
+                  <p className="text-foreground/70">Frontend & Backend</p>
+                </div>
+                <div className="space-y-2">
+                  <p className="font-semibold text-primary">UI/UX Designer</p>
+                  <p className="text-foreground/70">Modern Interfaces</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -194,8 +231,50 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Workspace Section */}
+      <section className="py-20 md:py-32 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            {/* Image */}
+            <div>
+              <img 
+                src="https://d2xsxph8kpxj0f.cloudfront.net/310519663702425039/jauxGBRwKMk5V9N5e4riqk/computer-workspace-cWaMtTzBJrbcBixkJeYaw6.webp"
+                alt="Modern development workspace"
+                className="rounded-2xl shadow-lg w-full h-auto object-cover"
+              />
+            </div>
+
+            {/* Content */}
+            <div className="space-y-6">
+              <h2 className="text-4xl md:text-5xl font-bold text-primary">My Development Approach</h2>
+              <p className="text-lg text-foreground/80 leading-relaxed">
+                I believe in creating solutions that are not just functional, but also beautiful and intuitive. Every project is an opportunity to combine cutting-edge technology with thoughtful design.
+              </p>
+              <ul className="space-y-3">
+                <li className="flex gap-3">
+                  <span className="text-accent font-bold">✓</span>
+                  <span className="text-foreground/80">Modern tech stack with React, Node.js, and databases</span>
+                </li>
+                <li className="flex gap-3">
+                  <span className="text-accent font-bold">✓</span>
+                  <span className="text-foreground/80">Responsive design that works on all devices</span>
+                </li>
+                <li className="flex gap-3">
+                  <span className="text-accent font-bold">✓</span>
+                  <span className="text-foreground/80">Performance optimization and clean code practices</span>
+                </li>
+                <li className="flex gap-3">
+                  <span className="text-accent font-bold">✓</span>
+                  <span className="text-foreground/80">Continuous support and maintenance</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Projects Section */}
-      <section id="projects" className="py-20 md:py-32 bg-white">
+      <section id="projects" className="py-20 md:py-32 bg-gradient-to-b from-blue-50 to-white">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold text-primary mb-4">Featured Projects</h2>
@@ -227,7 +306,7 @@ export default function Home() {
       </section>
 
       {/* Services Section */}
-      <section id="services" className="py-20 md:py-32 bg-gradient-to-b from-blue-50 to-white">
+      <section id="services" className="py-20 md:py-32 bg-white">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold text-primary mb-4">Services</h2>
@@ -253,6 +332,24 @@ export default function Home() {
             <h3 className="text-2xl font-bold mb-4">Ready to start your project?</h3>
             <p className="mb-6 text-white/90">Let's discuss how I can help bring your ideas to life</p>
             <Button className="bg-white text-primary hover:bg-white/90">Schedule a Consultation</Button>
+          </div>
+        </div>
+      </section>
+
+      {/* Developer Image Section */}
+      <section className="py-20 md:py-32 bg-gradient-to-b from-blue-50 to-white">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl md:text-5xl font-bold text-primary mb-4">Passionate About Code</h2>
+            <p className="text-lg text-foreground/70">Dedicated to building exceptional digital solutions</p>
+          </div>
+
+          <div className="max-w-4xl mx-auto">
+            <img 
+              src="https://d2xsxph8kpxj0f.cloudfront.net/310519663702425039/jauxGBRwKMk5V9N5e4riqk/developer-coding-24giVLMbAvhK7gfw7DcNHp.webp"
+              alt="Developer coding"
+              className="rounded-2xl shadow-lg w-full h-auto object-cover"
+            />
           </div>
         </div>
       </section>
